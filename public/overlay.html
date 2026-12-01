@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Marcador Deportivo - Overlay OBS</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="stylesheet" href="overlay.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,18 +25,23 @@
       </div>
     </div>
 
-    <!-- Barra superior: Información del torneo y tiempo -->
+    <!-- Barra superior: Logotipo, Información del torneo y tiempo -->
     <div class="meta-bar">
+      <div class="brand-logo-wrap">
+        <img src="assets/logo.png" alt="MatchUp" class="brand-logo">
+      </div>
       <div class="tournament-info">
         <span id="tournament-name" class="tournament-name">TORNEO DEPORTIVO</span>
         <span class="meta-sep">•</span>
         <span id="match-stage" class="match-stage">FASE REGULAR</span>
       </div>
-      <div id="set-indicator-badge" class="set-indicator">
-        SET <span id="current-set-num">1</span><span id="max-sets-container"> / <span id="max-sets-num">3</span></span>
-      </div>
-      <div id="timer-badge" class="timer-badge hidden">
-        ⏱ <span id="timer-display">00:00</span>
+      <div class="meta-badges">
+        <div id="set-indicator-badge" class="set-indicator">
+          SET <span id="current-set-num">1</span><span id="max-sets-container"> / <span id="max-sets-num">3</span></span>
+        </div>
+        <div id="timer-badge" class="timer-badge hidden">
+          ⏱ <span id="timer-display">00:00</span>
+        </div>
       </div>
     </div>
 

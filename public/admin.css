@@ -60,6 +60,14 @@ body {
   gap: 12px;
 }
 
+.admin-brand-logo {
+  height: 28px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 229, 255, 0.25));
+}
+
 .status-pill {
   display: flex;
   align-items: center;

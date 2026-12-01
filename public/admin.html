@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Panel de Control - Marcador Deportivo</title>
+  <title>Panel de Control - Marcador MatchupSports</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="stylesheet" href="admin.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
   <div class="admin-app">
-    
+
     <!-- HEADER -->
     <header class="app-header">
       <div class="header-left">
-        <h1 class="app-title">⚡ Marcador Live Studio</h1>
+        <img src="assets/logo.png" alt="MatchUp" class="admin-brand-logo">
+        <h1 class="app-title">Marcador MatchupSports</h1>
         <div id="connection-pill" class="status-pill offline">
           <span class="status-dot"></span> <span id="connection-text">Conectando...</span>
         </div>
@@ -49,7 +55,8 @@
 
     <!-- ACCIONES GLOBALES RÁPIDAS -->
     <section class="quick-actions-bar">
-      <button id="btn-swap-teams" class="btn btn-action" title="Intercambiar equipos de lado (nombres, colores, puntos y campos)">
+      <button id="btn-swap-teams" class="btn btn-action"
+        title="Intercambiar equipos de lado (nombres, colores, puntos y campos)">
         🔄 Intercambiar Lados
       </button>
       <button id="btn-new-set" class="btn btn-action" title="Reiniciar puntaje para nuevo set y sumar +1 al set actual">
@@ -65,13 +72,14 @@
 
     <!-- ZONA CENTRAL DE MARCADOR (EQUIPO 1 VS EQUIPO 2) -->
     <main class="teams-container">
-      
+
       <!-- EQUIPO 1 -->
       <section class="team-panel team-1-panel">
         <div class="team-header">
           <div class="team-title-row">
             <input type="text" id="t1-name" class="input-team-name" placeholder="Nombre Equipo 1" value="Local">
-            <span class="pos-badge pos-top" id="t1-pos-badge" title="Posición en el marcador de OBS">⬆ Posición Arriba</span>
+            <span class="pos-badge pos-top" id="t1-pos-badge" title="Posición en el marcador de OBS">⬆ Posición
+              Arriba</span>
           </div>
           <div class="color-picker-wrapper">
             <input type="color" id="t1-color" value="#2563eb" title="Color del equipo">
@@ -181,7 +189,8 @@
             <label for="timeout-default-dur">Duración de Tiempo Fuera (segundos):</label>
             <div class="stepper-inline">
               <button class="btn-step" id="btn-timeout-dur-minus">-5</button>
-              <input type="number" id="timeout-default-dur" class="form-input mini-dur-input" min="5" max="300" value="30">
+              <input type="number" id="timeout-default-dur" class="form-input mini-dur-input" min="5" max="300"
+                value="30">
               <button class="btn-step" id="btn-timeout-dur-plus">+5</button>
             </div>
           </div>
@@ -191,7 +200,8 @@
               <span class="aatb-pulse">●</span>
               <span>Tiempo Fuera: <strong id="aatb-team-name">LOCAL</strong> (<span id="aatb-seconds">30s</span>)</span>
             </div>
-            <button id="btn-bar-cancel-timeout" class="btn btn-sm btn-danger" title="Terminar el tiempo fuera antes de que termine el cronómetro">
+            <button id="btn-bar-cancel-timeout" class="btn btn-sm btn-danger"
+              title="Terminar el tiempo fuera antes de que termine el cronómetro">
               ⏹ Terminar Ahora
             </button>
           </div>
@@ -203,7 +213,8 @@
         <div class="team-header">
           <div class="team-title-row">
             <input type="text" id="t2-name" class="input-team-name" placeholder="Nombre Equipo 2" value="Visitante">
-            <span class="pos-badge pos-bottom" id="t2-pos-badge" title="Posición en el marcador de OBS">⬇ Posición Inferior</span>
+            <span class="pos-badge pos-bottom" id="t2-pos-badge" title="Posición en el marcador de OBS">⬇ Posición
+              Inferior</span>
           </div>
           <div class="color-picker-wrapper">
             <input type="color" id="t2-color" value="#dc2626" title="Color del equipo">
@@ -278,7 +289,8 @@
         <form id="form-add-field" class="add-field-form">
           <div class="form-group">
             <label for="new-field-label">Nombre del Campo:</label>
-            <input type="text" id="new-field-label" class="form-input" placeholder="Ej: Faltas, Tarjetas, Patrocinador" required>
+            <input type="text" id="new-field-label" class="form-input" placeholder="Ej: Faltas, Tarjetas, Patrocinador"
+              required>
           </div>
 
           <div class="form-group">
@@ -303,7 +315,8 @@
       <div class="section-header">
         <div>
           <h2>⭐ Patrocinadores y Sponsors</h2>
-          <p class="subtitle">Gestiona marcas comerciales. Puedes mostrarlas rotando durante el <strong>Tiempo Fuera</strong> y/o activarlas en pantalla durante el <strong>Juego en Vivo</strong>.</p>
+          <p class="subtitle">Gestiona marcas comerciales. Puedes mostrarlas rotando durante el <strong>Tiempo
+              Fuera</strong> y/o activarlas en pantalla durante el <strong>Juego en Vivo</strong>.</p>
         </div>
       </div>
 
@@ -348,13 +361,15 @@
           <form id="form-add-sponsor" class="add-sponsor-form">
             <div class="form-group">
               <label for="new-sponsor-name">Nombre de la Marca o Empresa:</label>
-              <input type="text" id="new-sponsor-name" class="form-input" placeholder="Ej: Red Bull, Gatorade, Nike" required>
+              <input type="text" id="new-sponsor-name" class="form-input" placeholder="Ej: Red Bull, Gatorade, Nike"
+                required>
             </div>
 
             <div class="form-group">
               <label>Logo / Imagen (Opcional):</label>
               <div class="image-input-options">
-                <input type="text" id="new-sponsor-img-url" class="form-input" placeholder="URL de imagen (https://...)">
+                <input type="text" id="new-sponsor-img-url" class="form-input"
+                  placeholder="URL de imagen (https://...)">
                 <div class="file-upload-wrapper">
                   <label for="new-sponsor-file" class="btn btn-secondary btn-sm file-btn">📁 Subir Archivo Local</label>
                   <input type="file" id="new-sponsor-file" accept="image/*" style="display: none;">
@@ -397,7 +412,7 @@
         <div class="modal-badge-pulse">⏱ TIEMPO FUERA EN CURSO</div>
         <h2 id="timeout-admin-team" class="modal-team-title">EQUIPO LOCAL</h2>
         <p class="modal-subtitle">Transmitiendo anuncio y rotación en vivo para OBS Studio</p>
-        
+
         <div class="modal-timer-box">
           <span class="modal-timer-label">Tiempo restante:</span>
           <span id="timeout-admin-seconds" class="modal-timer-num">30s</span>
@@ -423,7 +438,8 @@
           </div>
         </div>
 
-        <button id="btn-close-timeout" class="btn btn-danger btn-modal-action" title="Terminar el tiempo fuera antes de que expire el cronómetro">
+        <button id="btn-close-timeout" class="btn btn-danger btn-modal-action"
+          title="Terminar el tiempo fuera antes de que expire el cronómetro">
           ⏹ Terminar Tiempo Fuera Ahora
         </button>
       </div>
@@ -433,4 +449,5 @@
 
   <script src="admin.js"></script>
 </body>
+
 </html>

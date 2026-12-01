@@ -20,6 +20,8 @@ body {
   position: absolute;
   display: flex;
   flex-direction: column;
+  min-width: 440px;
+  max-width: 580px;
   transition: all 0.3s ease;
   filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.65));
 }
@@ -46,15 +48,16 @@ body {
   transform: translateX(-50%);
 }
 
-/* --- Barra Superior (Torneo / Set / Timer) --- */
+/* --- Barra Superior (Logotipo / Torneo / Set / Timer) --- */
 .meta-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   background: rgba(15, 23, 42, 0.95);
   border-top-left-radius: 8px;
   border-top-right-radius: 8px;
-  padding: 6px 16px;
+  padding: 6px 14px;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -64,10 +67,28 @@ body {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
+.brand-logo-wrap {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding-right: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.brand-logo {
+  height: 20px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 4px rgba(0, 229, 255, 0.28));
+}
+
 .tournament-info {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
   white-space: nowrap;
 }
@@ -75,14 +96,26 @@ body {
 .tournament-name {
   color: #f8fafc;
   font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .meta-sep {
   color: #475569;
+  flex-shrink: 0;
 }
 
 .match-stage {
   color: #cbd5e1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
 }
 
 .set-indicator {
@@ -91,6 +124,7 @@ body {
   border-radius: 4px;
   color: #facc15;
   font-weight: 800;
+  white-space: nowrap;
 }
 
 .timer-badge {
@@ -103,20 +137,20 @@ body {
   border-radius: 4px;
   font-variant-numeric: tabular-nums;
   font-weight: 800;
+  white-space: nowrap;
 }
 
 /* --- Marcador Principal (Formato Broadcast Stacked / 2 Filas) --- */
 .scoreboard-main {
   display: flex;
   flex-direction: column;
+  width: 100%;
   background: rgba(15, 23, 42, 0.94);
   backdrop-filter: blur(12px);
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-top: none;
-  min-width: 380px;
-  max-width: 500px;
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
 }
