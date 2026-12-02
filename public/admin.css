@@ -504,7 +504,7 @@ body {
 
 .custom-fields-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 12px;
 }
 
@@ -1052,4 +1052,78 @@ kbd {
 
 .hidden {
   display: none !important;
+}
+
+/* RESPONSIVE MÓVIL / TABLET */
+@media (max-width: 640px) {
+  body {
+    padding: 10px;
+  }
+
+  .app-header {
+    padding: 12px;
+  }
+
+  .header-left {
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .header-center,
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .header-right .btn {
+    flex: 1;
+    padding: 8px 6px;
+    font-size: 0.78rem;
+  }
+
+  .quick-actions-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .team-panel {
+    padding: 14px;
+  }
+
+  .team-title-row {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .input-team-name {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .score-big {
+    font-size: 3.75rem;
+  }
+
+  .btn-score {
+    padding: 12px 4px;
+    font-size: 1.1rem;
+  }
+
+  .team-substats {
+    grid-template-columns: 1fr;
+  }
+
+  .sponsor-item-card {
+    flex-wrap: wrap;
+  }
+
+  .modal-card {
+    padding: 20px 16px;
+  }
+
+  .adjust-buttons {
+    flex-wrap: wrap;
+  }
 }
